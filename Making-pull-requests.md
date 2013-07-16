@@ -1,0 +1,1 @@
+Please make your pull requests in the **r1-dev** branch, as the master branch currently contains the old codebase which is not being actively developed right now. When r1-dev goes stable it will be merged back in the master branch.
