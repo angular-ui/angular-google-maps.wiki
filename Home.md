@@ -1,1 +1,1 @@
-All you need is [here](http://angular-google-maps.org/) :)
+All you need is [here](http://angular-google-maps.org/) and [here](https://plus.google.com/communities/101653511105172739950?utm_source=wiki&utm_medium=link) :)
