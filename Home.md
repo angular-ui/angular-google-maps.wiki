@@ -3,6 +3,7 @@ Most of your needs are located:
 - [examples / issue examples](http://github.com/nlaplante/angular-google-maps/tree/master/example)
 - [G+](https://plus.google.com/communities/101653511105172739950?utm_source=wiki&utm_medium=link)
 - [issues](https://github.com/nlaplante/angular-google-maps/issues)
+- [Stack Overflow](http://stackoverflow.com/questions/tagged/angular-google-maps)
 
 ## Hey XY and Z are missing.. please add this!
 If something you find out to be not obvious (eureka moment); feel free to add to the website or 
