@@ -1,6 +1,6 @@
 ##Branch Schema:
 
-- *master* is intended to always be in a stable state with only hotfixes and or patches going directly into it via forks or (origin) hotfix/patch branches.
+- **master** is intended to always be in a stable state with only hotfixes and or patches going directly into it via forks or (origin) hotfix/patch branches.
 
 - **develop** is a non-stable and feature-added branch. This is where either many fixes, revisions, minor, and major changes are taking place. If your working on something new or if it is a ton of changes please work off develop and do a PR against it.
 
