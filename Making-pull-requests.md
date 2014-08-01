@@ -8,8 +8,8 @@
 
   Are branches of a yeomon/angular application which is what the github pages and angular-google-maps.org are running on. 
 
-- **website** - website that targets the master branch
-- **website-develop** - "" develop branch
+  - **website** - website that targets the master branch
+  - **website-develop** - "" develop branch
 
 ##As a team member (w access to pushing upstream):
 
