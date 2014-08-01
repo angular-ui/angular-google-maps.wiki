@@ -4,9 +4,9 @@
 
 - **develop** is a non-stable and feature-added branch. This is where either many fixes, revisions, minor, and major changes are taking place. If your working on something new or if it is a ton of changes please work off develop and do a PR against it.
 
-**website branches:**
+- **website branches:**
 
-Are branches of a yeomon/angular application which is what the github pages and angular-google-maps.org are running on. 
+  Are branches of a yeomon/angular application which is what the github pages and angular-google-maps.org are running on. 
 
 - **website** - website that targets the master branch
 - **website-develop** - "" develop branch
