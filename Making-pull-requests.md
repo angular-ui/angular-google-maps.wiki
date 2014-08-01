@@ -1,4 +1,4 @@
-##Branch Schema:
+##Branch Scheme:
 
 - **master** is intended to always be in a stable state with only hotfixes and or patches going directly into it via forks or (origin) hotfix/patch branches.
 
