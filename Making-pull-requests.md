@@ -11,7 +11,5 @@
   - **website** - website that targets the master branch
   - **website-develop** - "" develop branch
 
-##As a team member (w access to pushing upstream):
-
-We try to follow [git flow](http://nvie.com/posts/a-successful-git-branching-model/)  [gitflow github](https://github.com/nvie/gitflow)
+##As a team member (has access to pushing upstream) we try to follow [git flow](http://nvie.com/posts/a-successful-git-branching-model/)  [gitflow github](https://github.com/nvie/gitflow)
 
