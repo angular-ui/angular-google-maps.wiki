@@ -1,4 +1,4 @@
-[Website FAQ](http://nlaplante.github.io/angular-google-maps/#!/faq)
+[Website FAQ](http://angular-ui.github.io/angular-google-maps/#!/faq)
 
 FAQs Continued:
 
