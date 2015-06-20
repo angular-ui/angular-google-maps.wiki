@@ -1,5 +1,5 @@
 Most of your needs are located:
-- [website / github pages](http://nlaplante.github.io/angular-google-maps) 
+- [website / github pages](http://angular-ui.github.io/angular-google-maps) 
 - [examples / issue examples](http://github.com/nlaplante/angular-google-maps/tree/master/example)
 - [G+](https://plus.google.com/communities/101653511105172739950?utm_source=wiki&utm_medium=link)
 - [issues](https://github.com/nlaplante/angular-google-maps/issues)
