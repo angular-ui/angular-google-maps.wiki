@@ -6,8 +6,7 @@ Most of your needs are located:
 - [Stack Overflow](http://stackoverflow.com/questions/tagged/angular-google-maps)
 
 ## Hey XY and Z are missing.. please add this!
-If something you find out to be not obvious (eureka moment); feel free to add to the website or 
-website-develop branch. The website branch targets master and the former, develop. If a PR is intimidating then please add stuff to this WIKI. The WIKI can be a joint effort of keeping people informed along with the website, G+ and issues.
+If something you find out to be not obvious (eureka moment); feel free to add to the website branch. The website branch targets master and the former, develop. If a PR is intimidating then please add stuff to this WIKI. The WIKI can be a joint effort of keeping people informed along with the website, G+ and issues.
 
 ## [Issues](https://github.com/nlaplante/angular-google-maps/issues)
 
