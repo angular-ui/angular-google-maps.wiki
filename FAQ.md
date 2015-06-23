@@ -4,7 +4,7 @@
 
 If you feel like anything's missing or could be clarified, or if you'd like to add a new Q&A to the FAQ list, please contribute!
 
-## Why am I getting an error when evaluating `control.getGmap()`? Why is `control.getGMap` undefined?
+## Why am I getting an error when evaluating `control.getGMap()`? Why is `control.getGMap` undefined?
 
 All control objects are guaranteed to be augmented with their control methods **only** when the `uiGmapIsReady` service's promise has resolved.
 
