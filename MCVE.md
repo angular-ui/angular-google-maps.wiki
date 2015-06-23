@@ -1,4 +1,4 @@
-# How to create a Minimal, Complete, and Verifiable example\* (MCVE)
+# How to create a Minimal, Complete, and Verifiable example<sup>\*</sup> (MCVE)
 
 <sub>\*: Humbly reproduced and possibly slightly modified from an original at [stackoverflow.com](http://stackoverflow.com/help/mcve). Note that this write-up offers general advice. Interpolate if appropriate when [discussing this project](https://github.com/angular-ui/angular-google-maps/issues).</sub>
 
