@@ -18,9 +18,9 @@ This section gathers copyable Markdown snippets that seem useful when triaging [
 
 ### When the issue could use a runnable example
 
-> It's best to include a link to an immediately runnable [MCVE](https://github.com/angular-ui/angular-google-maps/wiki/MCVE) when raising issues like this. Plunker is preferred, but anything you're comfortable with is also fine as long as it demonstrates what you're asking about by showing what you've tried. Thanks.
+> It's best to include a link to an immediately runnable [MCVE](https://github.com/angular-ui/angular-google-maps/wiki/MCVE) when raising issues like this. Plunker is preferred, but anything you're comfortable with is also fine as long as it demonstrates the behavior you're asking about. Thanks.
 
-- Copy this: `It's best to include a link to an immediately runnable [MCVE](https://github.com/angular-ui/angular-google-maps/wiki/MCVE) when raising issues like this. Plunker is preferred, but anything you're comfortable with is also fine as long as it demonstrates what you're asking about by showing what you've tried. Thanks.`
+- Copy this: `It's best to include a link to an immediately runnable [MCVE](https://github.com/angular-ui/angular-google-maps/wiki/MCVE) when raising issues like this. Plunker is preferred, but anything you're comfortable with is also fine as long as it demonstrates the behavior you're asking about. Thanks.`
 
 ### When the issue is a question answered by the FAQ
 
