@@ -11,3 +11,9 @@ All control objects are guaranteed to be augmented with their control methods **
 Note that the `uiGmapGoogleMapApi` service/promise does **not** signal that control objects have been augmented with their control methods. Its purpose is to signal that the Google Maps JS API has been loaded (i.e. that the `google.maps` global object is available).
 
 Please see [the API reference](http://angular-ui.github.io/angular-google-maps/#!/api) for details on `uiGmapIsReady`.
+
+## Why doesn't my `ui-gmap-window` `InfoWindow` with a nested template show all of its content?
+
+When you provide a window directive with a nested template, it currently (AOTW) uses only the first child element from that nested template. See the `showWindow` method in [`WindowChildModel`](https://github.com/angular-ui/angular-google-maps/blob/master/src/coffee/directives/api/models/child/window-child-model.coffee), as well as issues #1340 and #1310. This behavior may eventually change so that all child elements are used by the directive.
+
+For now, if you have more than one top-level element in your nested template, place all those elements inside a single `div` and make that `div` the only child of your `ui-gmap-window` directive element.
