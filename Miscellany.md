@@ -1,17 +1,5 @@
 This page gathers not-yet-categorized notes that are relevant or useful to this project.
 
-## How to get your questions answered fast and accurately
-
-Please be considerate of others' time and effort, which is often entirely volunteered.
-
-If you're asking a question, it needs to have this information:
-
-1. What seems wrong?
-2. What were you expecting instead?
-3. Where is a [small, complete, and runnable example of the problem](https://github.com/angular-ui/angular-google-maps/wiki/MCVE)?
-
-If you're joining an existing question, help fill in any of this information that might be missing.
-
 ## Comment preps
 
 This section gathers copyable Markdown snippets that seem useful when triaging [our issues](https://github.com/angular-ui/angular-google-maps/issues).
