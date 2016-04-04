@@ -14,6 +14,8 @@ Please search the issues thoroughly as many amazing nuggets of information can b
 
 If you feel it necessary to create a ticket for the FAQ or documentation; it will be reached in not the most timely manner. Therefore it is better for you to make an attempt if you want something done quicker. So a good solution would be to add it to the wiki here.
 
+**NOTE**: If you create an issue without a [MVCE](https://github.com/angular-ui/angular-google-maps/wiki/MCVE) your issue will be immediately closed until an one exists. Otherwise the issue clutters what can be prioritized and completed.
+
 
 [[FAQ|FAQ]]
 
